@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet Choice - Browse Breeds</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🐾 Pet Choice</h1>
+    <p>Find Your Perfect Feline Companion</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="pets.html">Browse Breeds</a>
+    <a href="about.html">About</a>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h2>Discover Your Perfect Cat Breed</h2>
+
+        <p>
+            Compare personalities, lifespan,
+            origin, and characteristics to find
+            a cat that matches your lifestyle.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="controls">
+
+    <input
+        type="text"
+        id="searchBox"
+        placeholder="Search breed..."
+    >
+
+    <select id="originFilter">
+        <option value="all">All Origins</option>
+    </select>
+
+    <select id="sortSelect">
+        <option value="default">Sort Breeds</option>
+        <option value="az">A-Z</option>
+        <option value="za">Z-A</option>
+    </select>
+
+    <button id="resetBtn">
+        Reset
+    </button>
+
+</section>
+
+<h3 id="resultCount"></h3>
+
+<div id="catsContainer">
+
+    <h2 style="text-align:center">
+        Loading cat breeds...
+    </h2>
+
+</div>
+
+<footer>
+    <p>
+        Devkumar Patel & Ebuka Akaegbusi | WEB700
+    </p>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
